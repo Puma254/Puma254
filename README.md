@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm Puma254
 
-<!--
-**Puma254/Puma254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. Full-stack engineer.
 
-Here are some ideas to get you started:
+Greetings! I'm a hobbyist developer who enjoys cooking. Building things with Go & Docker. Speaks Serbian. Getting better at C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** Full-stack engineer · PHP.
+
+**Daily drivers:** Python & FastAPI, Kotlin, Julia, Kotlin & Android, TypeScript, React & Node.js, JavaScript & React, Perl
+
+**Right now:** Exploring self-hosting; Building a side project that keeps growing; Learning Perl and Ruby.
+
+**Languages:** Native Malay, conversational Lithuanian
